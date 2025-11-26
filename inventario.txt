@@ -1,0 +1,4 @@
+Nombre | Cantidad | Precio
+zxv,55,1.0
+as,58,52.0
+qsf,6,52.0
